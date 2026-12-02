@@ -20,11 +20,11 @@ msgstr ""
 
 #: youtube_dl_gui/__init__.py:91
 msgid "Error"
-msgstr ""
+msgstr "Errore"
 
 #: youtube_dl_gui/__init__.py:91
 msgid "Failed to locate youtube-dl and updates are disabled"
-msgstr ""
+msgstr "Impossibile trovare youtube-dl e gli aggiornamenti sono disabilitati"
 
 #: youtube_dl_gui/formats.py:9 youtube_dl_gui/formats.py:109
 msgid "ID"
@@ -201,7 +201,7 @@ msgstr "Estensione"
 
 #: youtube_dl_gui/mainframe.py:142
 msgid "Size"
-msgstr "Size"
+msgstr "Dimensione"
 
 #: youtube_dl_gui/mainframe.py:143
 msgid "Percent"
@@ -209,7 +209,7 @@ msgstr "Percentuale"
 
 #: youtube_dl_gui/mainframe.py:144
 msgid "ETA"
-msgstr "ETA"
+msgstr "Tempo stimato"
 
 #: youtube_dl_gui/mainframe.py:145
 msgid "Speed"
@@ -293,7 +293,7 @@ msgstr "Nessun elemento da scaricare"
 
 #: youtube_dl_gui/mainframe.py:1040
 msgid "Updates are disabled for your system. Please use the system's package manager to update youtube-dl."
-msgstr ""
+msgstr "Gli aggiornamenti sono disabilitati per il tuo sistema. Usa il gestore di pacchetti del sistema per aggiornare youtube-dl."
 
 #: youtube_dl_gui/mainframe.py:1065
 msgid "Are you sure you want to exit?"
@@ -593,7 +593,7 @@ msgstr "Ignora configurazione youtube-dl"
 
 #: youtube_dl_gui/optionsframe.py:866
 msgid "No mtime"
-msgstr "No mtime"
+msgstr "Non modificare data file (No mtime)"
 
 #: youtube_dl_gui/optionsframe.py:867
 msgid "Prefer native HLS"
